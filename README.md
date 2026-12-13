@@ -1,5 +1,5 @@
 # RecipeVerse
-A six-view Ionic React application for finding recipes and planning a week of meals. No account, server database or private API key is required. Discover recipes beginning with A, search by name, narrow results by category and cuisine, save a card, and assign a recipe to a calendar date.
+A six-view Ionic React application for finding recipes and planning a week of meals. No account, server database or private API key is required. Discover recipes beginning with A, search by name, narrow results by category and cuisine, save a card, and assign a recipe to a clander date.
 
 ## Install and run
 Extract the archive. In `submission/app`, use Node.js 22.12 or later and npm. The verified environment used Node 24.22.3. Installation requires npm registry access. Live recipes and their photos require TheMealDB connectivity.
